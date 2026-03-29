@@ -1,0 +1,16 @@
+{
+  "name": "qwik",
+  "version": "0.0.1",
+  "scripts": {
+    "build": "qwik build",
+    "build.client": "vite build",
+    "build.ssr": "vite build --ssr src/entry.ssr.tsx"
+  },
+  "dependencies": {
+    "@builder.io/qwik": "^1.9.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "typescript": "^5.0.0"
+  }
+}
